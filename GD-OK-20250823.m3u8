@@ -2,9 +2,9 @@
 
 #EXTINF:-1 ,咪咕4K-1
 http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226938/1.m3u8
-#EXTINF:-1 ,咪咕4K-1
-http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226989/1.m3u8
 #EXTINF:-1 ,咪咕4K-2
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226989/1.m3u8
+#EXTINF:-1 ,咪咕4K-3
 http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226991/1.m3u8
 #EXTINF:-1 ,CCTV1
 http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226737/1.m3u8
@@ -136,27 +136,27 @@ http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226703/1.m3u8
 http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226891/1.m3u8
 #EXTINF:-1 ,哒啵赛事
 http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226905/1.m3u8
-#EXTINF:-1 ,睛彩竞技
+#EXTINF:-1 ,睛彩竞技1
 http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226870/1.m3u8
-#EXTINF:-1 ,睛彩竞技
+#EXTINF:-1 ,睛彩竞技2
 http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226969/1.m3u8
-#EXTINF:-1 ,睛彩竞技
+#EXTINF:-1 ,睛彩竞技3
 http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226988/1.m3u8
-#EXTINF:-1 ,睛彩青少
+#EXTINF:-1 ,睛彩青少1
 http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226992/1.m3u8
-#EXTINF:-1 ,睛彩青少
+#EXTINF:-1 ,睛彩青少2
 http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226930/1.m3u8
-#EXTINF:-1 ,睛彩青少
+#EXTINF:-1 ,睛彩青少3
 http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226965/1.m3u8
-#EXTINF:-1 ,睛彩广场舞
+#EXTINF:-1 ,睛彩广场舞1
 http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226933/1.m3u8
-#EXTINF:-1 ,睛彩广场舞
+#EXTINF:-1 ,睛彩广场舞2
 http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221227036/1.m3u8
-#EXTINF:-1 ,睛彩篮球
+#EXTINF:-1 ,睛彩篮球1
 http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226952/1.m3u8
-#EXTINF:-1 ,睛彩篮球
+#EXTINF:-1 ,睛彩篮球2
 http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226966/1.m3u8
-#EXTINF:-1 ,睛彩篮球
+#EXTINF:-1 ,睛彩篮球3
 http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226994/1.m3u8
 #EXTINF:-1 ,咪咕视频1
 http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226909/1.m3u8
@@ -228,7 +228,7 @@ http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221227027/1.m3u8
 http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221227030/1.m3u8
 #EXTINF:-1 ,央广购物
 http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221227413/1.m3u8
-#EXTINF:-1 ,芒果TV.信源检修中
+#EXTINF:-1 ,芒果TV.信源检修中1
 http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226754/1.m3u8
-#EXTINF:-1 ,芒果TV.信源检修中
+#EXTINF:-1 ,芒果TV.信源检修中2
 http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226955/1.m3u8
